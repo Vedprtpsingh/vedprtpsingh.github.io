@@ -42,88 +42,10 @@
       overflow: hidden;
     }
 
-    /* ── TOP BAR ── */
-    #topbar {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 1000;
-      height: 54px;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 20px;
-      backdrop-filter: blur(10px);
-    }
-
-    #topbar .brand {
-      font-family: 'Syne', sans-serif;
-      font-weight: 800;
-      font-size: 1.1rem;
-      letter-spacing: 0.04em;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-    }
-
-    #topbar .brand .dot {
-      width: 8px; height: 8px;
-      background: var(--accent);
-      border-radius: 50%;
-      display: inline-block;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(1.4); }
-    }
-
-    #topbar .actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    #topbar .actions a {
-      color: var(--muted);
-      font-size: 1.1rem;
-      text-decoration: none;
-      padding: 6px 8px;
-      border-radius: 6px;
-      transition: color 0.2s, background 0.2s;
-    }
-
-    #topbar .actions a:hover {
-      color: var(--accent);
-      background: rgba(0,198,162,0.08);
-    }
-
-    #topbar .actions .btn-open {
-      font-family: 'DM Sans', sans-serif;
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: var(--bg);
-      background: var(--accent);
-      border: none;
-      border-radius: 6px;
-      padding: 5px 14px;
-      text-decoration: none;
-      transition: background 0.2s;
-      letter-spacing: 0.02em;
-    }
-
-    #topbar .actions .btn-open:hover {
-      background: var(--accent-dark);
-    }
-
     /* ── LOADER ── */
     #loader {
       position: fixed;
-      top: 54px; left: 0; right: 0; bottom: 0;
+      top: 0; left: 0; right: 0; bottom: 0;
       background: var(--bg);
       display: flex;
       flex-direction: column;
@@ -162,9 +84,9 @@
     /* ── IFRAME ── */
     #portfolio-frame {
       position: fixed;
-      top: 54px; left: 0; right: 0; bottom: 0;
+      top: 0; left: 0; right: 0; bottom: 0;
       width: 100%;
-      height: calc(100vh - 54px);
+      height: 100vh;
       border: none;
       opacity: 0;
       transition: opacity 0.5s ease 0.2s;
@@ -178,7 +100,7 @@
     #fallback {
       display: none;
       position: fixed;
-      top: 54px; left: 0; right: 0; bottom: 0;
+      top: 0; left: 0; right: 0; bottom: 0;
       align-items: center;
       justify-content: center;
       flex-direction: column;
@@ -223,32 +145,6 @@
   </style>
 </head>
 <body>
-
-  <!-- TOP BAR -->
-  <div id="topbar">
-    <a class="brand" href="#">
-      <span class="dot"></span>
-      <span class="label" style="font-family:'Syne',sans-serif;">
-        VED PRATAP SINGH
-      </span>
-    </a>
-    <div class="actions">
-      <a href="https://github.com/vedprtpsingh" target="_blank" title="GitHub">
-        <i class="bi bi-github"></i>
-      </a>
-      <a href="https://www.linkedin.com/in/vedprtpsingh" target="_blank" title="LinkedIn">
-        <i class="bi bi-linkedin"></i>
-      </a>
-      <a
-        class="btn-open"
-        href="https://vedprtpsingh.vercel.app"
-        target="_blank"
-        title="Open in new tab"
-      >
-        <i class="bi bi-box-arrow-up-right me-1"></i>Open Site
-      </a>
-    </div>
-  </div>
 
   <!-- LOADER -->
   <div id="loader">
